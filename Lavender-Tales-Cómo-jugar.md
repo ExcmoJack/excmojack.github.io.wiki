@@ -1,3 +1,10 @@
+## Requisitos
+
+* Una ROM de [Lavender Tales](#descarga).
+* Un emulador, por ejemplo:
+  * [mGBA](https://mgba.io/downloads.html) para PC.
+  * [Retroarch](https://play.google.com/store/apps/details?id=com.retroarch) para Android.
+
 ## Descarga
 
 Para evitar anuncios, virus y malware en general de recomienda la descarga únicamente desde **Whack a Hack!**.
@@ -13,3 +20,5 @@ Lavender Tales se compone de 3 misiones y cada misión sigue la siguiente estruc
 3. El juego lleva automáticamente al jugador a Pueblo Lavanda.
 
 Si no ocurre exactamente esta secuencia, la misión no se ha completado.
+
+Si te pierdes, siempre puedes seguir la [guía](Lavender-Tales#guía-sin-spoilers).
