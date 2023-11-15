@@ -1,6 +1,9 @@
 Este es un ROM Hack corto, de 2 horas de duración que estuve haciendo desde el 15 de octubre de 2023 hasta el 30 del mismo mes con motivo de la celebración de Halloween.
 
-![Portada](https://whackahack.com/uploads/images/games/lavender-tales-cover.png)
+<p align="center">
+  <img src="https://excmojack.github.io/images/lt_titlescreen.png" />
+</p>
+
 
 ## Sinopsis
 En 'Lavender Tales', los jugadores comienzan su aventura en Pueblo Paleta, pero su tranquila partida se ve interrumpida por la llegada de una misteriosa figura. Esta persona mística lleva al jugador a Pueblo Lavanda, una localidad envuelta en sombras y atormentada por espíritus malignos. La misión es clara: ayudar a la misteriosa persona a liberar el pueblo de esta oscuridad.
