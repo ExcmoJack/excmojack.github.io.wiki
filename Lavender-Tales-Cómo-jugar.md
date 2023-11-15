@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://excmojack.github.io/images/lt_titlescreen.png" />
+</p>
+
+
 ## Requisitos
 
 * Una ROM de [Lavender Tales](#descarga).
