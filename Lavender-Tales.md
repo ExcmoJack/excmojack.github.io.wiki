@@ -15,8 +15,10 @@ Para enfrentar a los espíritus, el jugador deberá sumergirse en el folclore y 
 * Escenas de terror
 
 ## Guía sin spoilers
-* ¿Cómo se juega a este juego?
-* Casa del Inspector de Motes
-* Casa de la Luchadora
-* Casa del Sr. Fuji
-* Torre Pokémon
+
+* [¿Cómo se juega a este juego?](lavender-tales/como-jugar)
+* [Casa del Inspector de Motes](lavender-tales/casa-inspector-motes)
+* [Casa de la Luchadora](lavender-tales/casa-luchadora)
+* [Casa del Sr. Fuji](lavender-tales/casa-fuji)
+* [Torre Pokémon](lavender-tales/torre-pokemon)
+* [Preguntas frecuentes](lavender-tales/faq)
