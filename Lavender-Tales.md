@@ -17,8 +17,8 @@ Para enfrentar a los espíritus, el jugador deberá sumergirse en el folclore y 
 ## Guía sin spoilers
 
 * [¿Cómo se juega a este juego?](Lavender-Tales-Cómo-jugar)
-* [Casa del Inspector de Motes](lavender-tales_casa-inspector-motes)
-* [Casa de la Luchadora](lavender-tales_casa-luchadora)
-* [Casa del Sr. Fuji](lavender-tales/casa-fuji)
-* [Torre Pokémon](lavender-tales_torre-pokemon)
-* [Preguntas frecuentes](lavender-tales_faq)
+* [Casa del Inspector de Motes](Lavender-Tales-Casa-del-Inspector-de-Motes)
+* [Casa de la Luchadora](Lavender-Tales-Casa-de-la-Luchadora)
+* [Casa del Sr. Fuji](Lavender-Tales-Casa-del-Señor-Fuji)
+* [Torre Pokémon](Lavender-Tales-Torre-Pokemon)
+* [Preguntas frecuentes](Lavender-Tales-Preguntas-Frecuentes)
